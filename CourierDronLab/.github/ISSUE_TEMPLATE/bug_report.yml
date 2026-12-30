@@ -1,0 +1,19 @@
+name: Ошибка
+description: Воспроизводимая проблема в симуляторе
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: ОС, Python и версия проекта
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Шаги воспроизведения, ожидаемый и фактический результат
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Очищенный журнал без секретов

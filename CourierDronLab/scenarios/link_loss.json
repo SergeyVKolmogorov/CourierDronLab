@@ -1,0 +1,37 @@
+[
+  {
+    "at": 0,
+    "command": "MISSION",
+    "args": {
+      "points": [
+        {
+          "x": 100,
+          "y": 0,
+          "z": 10,
+          "delivery": true
+        }
+      ]
+    }
+  },
+  {
+    "at": 0.1,
+    "command": "ARM"
+  },
+  {
+    "at": 0.2,
+    "command": "TAKEOFF",
+    "args": {
+      "alt": 15
+    }
+  },
+  {
+    "at": 8,
+    "fault": "uplink_blackout",
+    "value": true
+  },
+  {
+    "at": 80,
+    "fault": "uplink_blackout",
+    "value": false
+  }
+]

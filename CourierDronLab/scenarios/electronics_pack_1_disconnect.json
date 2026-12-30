@@ -1,0 +1,178 @@
+[
+  {
+    "at": 0,
+    "command": "ARM"
+  },
+  {
+    "at": 0.1,
+    "command": "TAKEOFF",
+    "args": {
+      "alt": 5
+    }
+  },
+  {
+    "at": 1,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 2,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 3,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 4,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 5,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 6,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 7,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 8,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 9,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 10,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 11,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 12,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 12,
+    "fault": "pack_1_disconnect",
+    "value": true
+  },
+  {
+    "at": 13,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 14,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 15,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 16,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 17,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 18,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 19,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 20,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 21,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 22,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 23,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 24,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 25,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 26,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 27,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 28,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 29,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 30,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 31,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 32,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 33,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 34,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 35,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 36,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 37,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 38,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 39,
+    "command": "HEARTBEAT"
+  },
+  {
+    "at": 40,
+    "command": "HEARTBEAT"
+  }
+]

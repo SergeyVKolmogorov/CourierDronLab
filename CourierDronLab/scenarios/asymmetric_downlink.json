@@ -1,0 +1,37 @@
+[
+  {
+    "at": 0,
+    "command": "MISSION",
+    "args": {
+      "points": [
+        {
+          "x": 100,
+          "y": 0,
+          "z": 10,
+          "delivery": true
+        }
+      ]
+    }
+  },
+  {
+    "at": 0.1,
+    "command": "ARM"
+  },
+  {
+    "at": 0.2,
+    "command": "START",
+    "args": {
+      "alt": 10
+    }
+  },
+  {
+    "at": 10,
+    "fault": "downlink_blackout",
+    "value": true
+  },
+  {
+    "at": 30,
+    "fault": "downlink_blackout",
+    "value": false
+  }
+]

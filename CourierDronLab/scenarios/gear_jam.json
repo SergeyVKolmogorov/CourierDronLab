@@ -1,0 +1,44 @@
+[
+  {
+    "at": 0,
+    "command": "MISSION",
+    "args": {
+      "points": [
+        {
+          "x": 100,
+          "y": 0,
+          "z": 10,
+          "delivery": true
+        }
+      ]
+    }
+  },
+  {
+    "at": 0.1,
+    "command": "ARM"
+  },
+  {
+    "at": 0.2,
+    "command": "START",
+    "args": {
+      "alt": 10
+    }
+  },
+  {
+    "at": 8,
+    "command": "GEAR",
+    "args": {
+      "down": false
+    }
+  },
+  {
+    "at": 9,
+    "fault": "gear_jam",
+    "value": true
+  },
+  {
+    "at": 40,
+    "fault": "gear_jam",
+    "value": false
+  }
+]

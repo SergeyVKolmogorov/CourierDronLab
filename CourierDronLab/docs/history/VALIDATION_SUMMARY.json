@@ -1,0 +1,23 @@
+{
+  "version": "0.2.5",
+  "platform": "Linux",
+  "python": "3.14.10",
+  "unit_tests_passed": 122,
+  "browser": "Chromium via Playwright",
+  "browser_records": 58,
+  "javascript_errors": [],
+  "layout_widths_tested": [
+    1440,
+    1024,
+    768,
+    360
+  ],
+  "map_contract_checks_passed": 8,
+  "external_2gis_loaded": true,
+  "external_2gis_note": "Tiles and selected marker loaded. During live tests the 2GIS SDK reduced zoom from 15 to 14 following tile errors; this limitation remains. Telemetry/follow zoom contract passes with stubbed API.",
+  "changed_runtime_files": [
+    "fpvlab/__init__.py",
+    "fpvlab/dashboard.html"
+  ],
+  "windows_android_physical_devices_tested": false
+}

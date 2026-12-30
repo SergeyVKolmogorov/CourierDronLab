@@ -1,0 +1,36 @@
+[
+  {
+    "at": 0,
+    "command": "MISSION",
+    "args": {
+      "points": [
+        {
+          "x": 100,
+          "y": 0,
+          "z": 10,
+          "delivery": true
+        }
+      ]
+    }
+  },
+  {
+    "at": 0.1,
+    "command": "ARM"
+  },
+  {
+    "at": 0.2,
+    "command": "START",
+    "args": {
+      "alt": 10
+    }
+  },
+  {
+    "at": 12,
+    "fault": "wind_e_mps",
+    "value": -12
+  },
+  {
+    "at": 13,
+    "command": "RTL"
+  }
+]
